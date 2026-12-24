@@ -31,6 +31,7 @@ set nobackup
 set noswapfile
 set splitbelow
 set splitright
+set clipmethod=wayland
 set clipboard=unnamedplus
 set undofile
 set undodir=~/.config/vim/undo//
